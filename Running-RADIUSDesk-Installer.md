@@ -2,4 +2,4 @@
 
 2. RADIUSDesk Installer requires root privileges to ensure it installs packages and configure your servers properly. Login as the **root** user or a user with **sudo privileges**. Run the installer and select **I** or **1** to start provisioning your server with RADIUSDesk. `cd radiusdesk-installer; ./rd-installer`
 
-3. Grab yourself a Cup of Coffee as the installer provisions your server with RADIUSDesk and reboot the server to ensure everything is persistent on reboot **[Optional]**.
+3. Grab yourself a **Cup of Coffee** as the installer provisions your server with RADIUSDesk and reboot the server to ensure everything is persistent on reboot **[Optional]**.
