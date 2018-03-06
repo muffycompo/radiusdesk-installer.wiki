@@ -1,4 +1,5 @@
-RADIUSDesk Installer Wiki
+**RADIUSDesk Installer Wiki**
+
 * Prerequisites
 * Downloading RADIUSDesk Installer from GitHub
 * Running RADIUSDesk Installer
