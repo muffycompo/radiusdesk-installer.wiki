@@ -13,7 +13,7 @@ apt-get upgrade
    - Usually, this is caused by having SELinux enabled or iptables running the default rules. Make sure SELinux is set to Permissive (`setenforce 0`) or disabled (`vi /etc/sysconfig/selinux`)
 
 3. FreeRADIUS Install Errors On Ubuntu 18 LTS (Contributed by https://github.com/stdkr)
-I installed radiusdesk successful on a fresh installed ubuntu 18 lts running as an virtual machine. While the installation I ran into some problems. Here are the problems I ran into and how I solved them. Perhaps someone finds this helpful.
+   - I installed radiusdesk successful on a fresh installed ubuntu 18 lts running as an virtual machine. While the installation I ran into some problems. Here are the problems I ran into and how I solved them. Perhaps someone finds this helpful.
 
 **Troubleshooting**
 
